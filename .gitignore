@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+dist/
+build/
+
+# PyCharm
+.idea/
+*.iml
+
+# 环境变量和敏感信息
+.env
+config.ini
+secrets.json
+*.key
+*.pem
+
+# 数据文件（根据需要调整）
+*.db
+*.sqlite
+*.log
+data/
+logs/

@@ -1,0 +1,36 @@
+{
+  "model_type": "LSTM",
+  "stock_symbol": "AAPL",
+  "sequence_length": 60,
+  "input_size": 1,
+  "hidden_size": 128,
+  "num_layers": 3,
+  "model_metrics": {
+    "mae": 2.447178125759936,
+    "rmse": 3.0052050384665474,
+    "r2": 0.4849216000492492,
+    "accuracy": 100.0,
+    "mean_error_percent": 1.2700595068044191
+  },
+  "data_info": {
+    "total_records": 730,
+    "date_range": {
+      "start": "2022-11-10",
+      "end": "2025-08-27"
+    },
+    "price_range": {
+      "min": 149.78764023859338,
+      "max": 275.6599740675527
+    }
+  },
+  "scaler_info": {
+    "feature_range": [
+      0,
+      1
+    ],
+    "data_min": 149.78764023859338,
+    "data_max": 275.6599740675527,
+    "scale": 0.007944557549547326
+  },
+  "created_at": "2025-08-27T22:59:18.606442"
+}
